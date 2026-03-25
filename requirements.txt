@@ -1,0 +1,5 @@
+ultralytics==8.0.49
+torch
+opencv-python
+numpy
+paddleocr==3.0.3
