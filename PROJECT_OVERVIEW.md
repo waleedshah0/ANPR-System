@@ -126,34 +126,6 @@ Once a plate is detected and text is extracted:
 
 ## Usage Examples
 
-### Basic Detection (without OCR)
-```bash
-python cli.py -i video.mp4 -o output.mp4 --no-ocr
-```
-Fastest mode - detection and tracking only, no text extraction.
-
-### Full Pipeline with Results Export
-```bash
-python cli.py -i video.mp4 -o output.mp4 --csv results.csv
-```
-Complete pipeline: detect → track → extract text → export video + CSV.
-
-### High-Speed Processing
-```bash
-python cli.py -i video.mp4 -o output.mp4 --csv results.csv --fps 2 -c 0.4
-```
-- Process at 2 FPS instead of 1 FPS (2x faster)
-- Lower confidence threshold (0.4 vs 0.5) to detect more plates
-- Useful for quick testing
-
-### Production Setup
-```bash
-python cli.py -i video.mp4 -o output.mp4 --csv results.csv -c 0.6 --fps 1
-```
-- Higher confidence (0.6) for fewer false positives
-- Process at 1 FPS for detailed analysis
-
----
 
 ## Project Structure
 
